@@ -1,4 +1,4 @@
-  * [Home](https://github.com/X0x1RG9f/astropi/wiki)
+  * [Home](https://github.com/X0x1RG9f/astropi/wiki) [[FR](https://github.com/X0x1RG9f/astropi/wiki)]
   * [Prices](https://github.com/X0x1RG9f/astropi/wiki)
   * [Circuit](https://github.com/X0x1RG9f/astropi/wiki)
     * [AstroPi Hat](https://github.com/X0x1RG9f/astropi/wiki)
