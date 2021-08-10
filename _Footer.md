@@ -1,7 +1,8 @@
 [![Last Release][release-shield]][release-url]
 [![Issues][issues-shield]][issues-url]
 [![Stars][stars-shield]][stars-url]
-[![Donate][donate-shield]][donate-url]
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate?business=S8L7CRH3CVYDG&no_recurring=0&currency_code=EUR)
+
 
 [release-shield]: https://img.shields.io/github/last-commit/X0x1RG9f/astropi?style=plastic
 [release-url]: https://github.com/X0x1RG9f/astropi
