@@ -4,6 +4,7 @@
     * [AstroPi Hat](https://github.com/X0x1RG9f/astropi/wiki)
     * [GPS & Meteo Module](https://github.com/X0x1RG9f/astropi/wiki)
   * [PCB](https://github.com/X0x1RG9f/astropi/wiki)
+    * [PCB Information](https://github.com/X0x1RG9f/astropi/wiki)
     * [PCB Soldering](https://github.com/X0x1RG9f/astropi/wiki)
     * [PCB Mounting](https://github.com/X0x1RG9f/astropi/wiki)
   * [Dew Heater](https://github.com/X0x1RG9f/astropi/wiki)
