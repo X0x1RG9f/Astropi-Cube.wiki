@@ -1,8 +1,7 @@
 [![Last Release][release-shield]][release-url]
 [![Issues][issues-shield]][issues-url]
 [![Stars][stars-shield]][stars-url]
-[![Donate](donate-shield)](donate-url)
-
+[![Donate][donate-shield]][donate-url]
 
 
 [release-shield]: https://img.shields.io/github/last-commit/X0x1RG9f/astropi?style=plastic
