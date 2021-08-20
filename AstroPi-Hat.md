@@ -8,7 +8,7 @@ All GPIOs from the Raspberry Pi 4B are used. The one remaining unused (16/20/21)
 ### 12v to 5v 3A Converter (Raspberry Pi)
 <p align="center"><img src="https://github.com/X0x1RG9f/astropi/blob/main/AstroPi/Schematics/12.png?raw=true" alt="Converter" width="300"></p>
 
-This module is used in order to convert our 12v input power into 5v (up to 3A) output power. The output will be used only by the Raspberry Pi. 
+This module is used in order to convert our 12v input power into 5v (up to 3A) output power. The output will be used only by the Raspberry Pi. At first, I was using a home made circuit with L7805 and LM2576 MOSFETs. However, these circuits were close to 50% and 75% efficiency. I preferred to go with a MP2315 microchip circuit approaching 90% efficiency. Thus, less power is loss in heat, especially on battery mode. 
 
 ### 12v to 5v 3A Converter (Other)
 <p align="center"><img src="https://github.com/X0x1RG9f/astropi/blob/main/AstroPi/Schematics/9.png?raw=true" alt="Converter" width="300"></p>
