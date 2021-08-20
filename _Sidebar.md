@@ -17,7 +17,7 @@
     * [I2C Protocol](https://github.com/X0x1RG9f/astropi/wiki/i2c-protocol)
     * [I2C Addresses](https://github.com/X0x1RG9f/astropi/wiki/i2c-address)
     * [Free GPIOs](https://github.com/X0x1RG9f/astropi/wiki/free-gpios)
-  * [List of "Don'ts"](https://github.com/X0x1RG9f/astropi/wiki/list-of-don-ts)
+  * [List of "Don'ts"](https://github.com/X0x1RG9f/astropi/wiki/List-of-Don'ts)
   * [Roadmap](https://github.com/X0x1RG9f/astropi/wiki/roadmap)
 
 ### <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/2560px-Flag_of_France.svg.png" alt="" height="15"> Version Française
