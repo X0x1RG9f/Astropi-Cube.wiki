@@ -1,4 +1,4 @@
-### English Version
+###  <img src="https://upload.wikimedia.org/wikipedia/en/thumb/a/ae/Flag_of_the_United_Kingdom.svg/800px-Flag_of_the_United_Kingdom.svg.png" alt="" height="15"> English Version
   * [Home](https://github.com/X0x1RG9f/astropi/wiki/home)
   * [Prices](https://github.com/X0x1RG9f/astropi/wiki/prices)
   * [Electronic Schematics](https://github.com/X0x1RG9f/astropi/wiki/electronic-schematics)
@@ -22,7 +22,7 @@
   * [Roadmap](https://github.com/X0x1RG9f/astropi/wiki/roadmap)
     * [Module: Focuser](https://github.com/X0x1RG9f/astropi/wiki/module-focuser)
 
-### Version Française
+### <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/2560px-Flag_of_France.svg.png" alt="" height="15"> Version Française
   * [Accueil](https://github.com/X0x1RG9f/astropi/wiki/home)
   * [Tarifs](https://github.com/X0x1RG9f/astropi/wiki/prices-fr)
   * [Schémas Electroniques](https://github.com/X0x1RG9f/astropi/wiki/electronic-schematics-fr)
