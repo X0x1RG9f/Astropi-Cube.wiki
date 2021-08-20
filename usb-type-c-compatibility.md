@@ -1,0 +1,1 @@
+<p align="center"><img src="https://github.com/X0x1RG9f/astropi/blob/main/AstroPi/Images/usb3.gif?raw=true" alt="Schematic" width="400"></p>
