@@ -1,4 +1,5 @@
 ### English Version
+  * [Home](https://github.com/X0x1RG9f/astropi/wiki/home)
   * [Prices](https://github.com/X0x1RG9f/astropi/wiki/prices_en)
   * [Electronic Schematics](https://github.com/X0x1RG9f/astropi/wiki/electronicschematics_en)
     * [AstroPi Hat](https://github.com/X0x1RG9f/astropi/wiki/astropihat_en)
@@ -22,6 +23,7 @@
     * [Module: Focuser](https://github.com/X0x1RG9f/astropi/wiki/modulefocuser_en)
 
 ### Version Française
+  * [Accueil](https://github.com/X0x1RG9f/astropi/wiki/home)
   * [Tarifs](https://github.com/X0x1RG9f/astropi/wiki/prices_fr)
   * [Schémas Electroniques](https://github.com/X0x1RG9f/astropi/wiki/electronicschematics_fr)
     * [AstroPi Hat](https://github.com/X0x1RG9f/astropi/wiki/astropihat_fr)
