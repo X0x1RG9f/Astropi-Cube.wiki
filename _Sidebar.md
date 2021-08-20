@@ -19,7 +19,6 @@
     * [Free GPIOs](https://github.com/X0x1RG9f/astropi/wiki/free-gpios)
   * [List of "Don'ts"](https://github.com/X0x1RG9f/astropi/wiki/list-of-don-ts)
   * [Roadmap](https://github.com/X0x1RG9f/astropi/wiki/roadmap)
-    * [Module: Focuser](https://github.com/X0x1RG9f/astropi/wiki/module-focuser)
 
 ### <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/2560px-Flag_of_France.svg.png" alt="" height="15"> Version Française
   * [Accueil](https://github.com/X0x1RG9f/astropi/wiki/home)
@@ -42,4 +41,3 @@
     * [GPIOs Libres](https://github.com/X0x1RG9f/astropi/wiki/free-gpios-fr)
   * [Liste des "Ne pas faire"](https://github.com/X0x1RG9f/astropi/wiki/list-of-don-ts-fr)
   * [Roadmap](https://github.com/X0x1RG9f/astropi/wiki/roadmap-fr)
-    * [Module : Focuser](https://github.com/X0x1RG9f/astropi/wiki/module-focuser-fr)
