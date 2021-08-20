@@ -2,7 +2,7 @@
   * [Home](https://github.com/X0x1RG9f/astropi/wiki/home)
   * [Prices](https://github.com/X0x1RG9f/astropi/wiki/prices)
   * [Electronic Schematics](https://github.com/X0x1RG9f/astropi/wiki/electronicschematics)
-    * [AstroPi Hat](https://github.com/X0x1RG9f/astropi/wiki/astropihat)
+    * [AstroPi Hat](https://github.com/X0x1RG9f/astropi/wiki/astropi-hat)
     * [Module: Meteo](https://github.com/X0x1RG9f/astropi/wiki/modulemeteo)
   * [PCB](https://github.com/X0x1RG9f/astropi/wiki/pcb)
     * [Information](https://github.com/X0x1RG9f/astropi/wiki/pcbinformation)
