@@ -40,4 +40,4 @@
     * [Adresses I2C](https://github.com/X0x1RG9f/astropi/wiki/i2c-address-fr)
     * [GPIOs Libres](https://github.com/X0x1RG9f/astropi/wiki/free-gpios-fr)
   * [Liste des "Ne pas faire"](https://github.com/X0x1RG9f/astropi/wiki/list-of-don-ts-fr)
-  * [Roadmap](https://github.com/X0x1RG9f/astropi/wiki/roadmap-fr)
+  * [Roadmap](https://github.com/X0x1RG9f/astropi/wiki/roadmap-[fr])
