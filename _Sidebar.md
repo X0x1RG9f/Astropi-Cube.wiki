@@ -1,5 +1,6 @@
 ###  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Great_Britain_%281707%E2%80%931800%29.svg/1200px-Flag_of_Great_Britain_%281707%E2%80%931800%29.svg.png" alt="" height="15"> English Version
   * [Home](https://github.com/X0x1RG9f/astropi-cube/wiki/home)
+  * [List of "Don'ts"](https://github.com/X0x1RG9f/astropi-cube/wiki/List-of-Don'ts)
   * [Prices](https://github.com/X0x1RG9f/astropi-cube/wiki/prices)
   * [Electronic Schematics](https://github.com/X0x1RG9f/astropi-cube/wiki/electronic-schematics)
     * [AstroPi Cube](https://github.com/X0x1RG9f/astropi-cube/wiki/astropi-hat)
@@ -18,10 +19,10 @@
     * [I2C Protocol](https://github.com/X0x1RG9f/astropi-cube/wiki/i2c-protocol)
     * [I2C Addresses](https://github.com/X0x1RG9f/astropi-cube/wiki/i2c-address)
     * [Free GPIOs](https://github.com/X0x1RG9f/astropi-cube/wiki/free-gpios)
-  * [List of "Don'ts"](https://github.com/X0x1RG9f/astropi-cube/wiki/List-of-Don'ts)
 
 ### <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/2560px-Flag_of_France.svg.png" alt="" height="15"> Version Française
   * [Accueil](https://github.com/X0x1RG9f/astropi-cube/wiki/home-[fr])
+  * [Liste des "Ne pas faire"](https://github.com/X0x1RG9f/astropi-cube/wiki/list-of-don-ts-[fr])
   * [Tarifs](https://github.com/X0x1RG9f/astropi-cube/wiki/prices-[fr])
   * [Schémas Electroniques](https://github.com/X0x1RG9f/astropi-cube/wiki/electronic-schematics-[fr])
     * [AstroPi Cube](https://github.com/X0x1RG9f/astropi-cube/wiki/astropi-hat)
@@ -40,4 +41,3 @@
     * [Protocole I2C](https://github.com/X0x1RG9f/astropi-cube/wiki/i2c-protocol-[fr])
     * [Adresses I2C](https://github.com/X0x1RG9f/astropi-cube/wiki/i2c-address-[fr])
     * [GPIOs Libres](https://github.com/X0x1RG9f/astropi-cube/wiki/free-gpios-[fr])
-  * [Liste des "Ne pas faire"](https://github.com/X0x1RG9f/astropi-cube/wiki/list-of-don-ts-[fr])
