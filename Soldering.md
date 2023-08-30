@@ -1,8 +1,1 @@
-## Disclaimers
-  - <strong> You may probably purchase lot of electronics on Aliexpress. If so (and even if not), I encourage you to test every device you buy (GPS, sensors, MOSFET, etc.) on a breadboard to ensure they are working properly BEFORE soldering them on the board.</strong> Space for soldering is not that big, and having to unsolder a 4/5 pins component is quite a hard job... Female pin headers can also be used for some components (GPS, Accelerometer, etc.).
- - There is not a lot of free space in the main case. I encourage you to use the smaller wires possible for the current needed:
-   - 20 AWG for Dew Controllers & Powers inputs / outputs
-   - 22/24 AWG for modules' GX12-7 connectors. Soldering the PCB to the GX12-7 connectors is the trickiest part: I used 20AWG wires and that was... quite hard. 
- - <strong>Before soldering connectors (GX12, DC12, Buttons, etc.), BE SURE they are already in place on the case!</strong> That can sounds stupid, but once soldered you won't be able to mount them.
- - Once connectors are mounted and soldered, ensure that no wire is touching another one (with multimeter) and use hot glue to ensure that wires won't move during assembly. 
- - Even if AstroPi Hat provides GX12-7 outputs, no modules will actually use the 7 pins in same time. Be smart and build GX12-7 to GX12-Y cables: 'Y' being the maximum needed module wires. No need to use GX12-7 on the module side if only GX12-4 is needed, because GX12-7 are harder to deal with. Just be careful that correct wire mapping is done between numbers on AstroPi Hat PCB and number on module PCB.
+In Progress...
