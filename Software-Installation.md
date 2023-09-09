@@ -2,9 +2,6 @@ Before installing all components necessary for AstroPi, please install first Ast
 
 Once installed and Internet available, please follow the following steps in order to ensure AstroPi Hat & Modules will be working properly :
 ```bash
-# apt-get update && apt-get upgrade
-# apt-get install git
-# git clone https://github.com/X0x1RG9f/astropi.git
-# cd ./astropi/
-# sh ./install.sh
+# sudo git clone https://github.com/X0x1RG9f/Astropi-Cube
+# sudo sh ./Astropi-Cube/AstroPi\ Cube/Install/install.sh
 ```
